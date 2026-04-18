@@ -1,0 +1,23 @@
+package com.app;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.app.model.Calculator;
+
+@SpringBootTest
+class JunitDemo1ApplicationTests {
+
+	
+	@Test
+	public void testAdd() {
+		Calculator cal = new Calculator();
+		int actualValue = cal.add(10, 20);
+		int expectedValue = 34;
+		
+		Assertions.assertEquals(expectedValue, actualValue);
+	}
+
+
+}

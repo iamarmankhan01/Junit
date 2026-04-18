@@ -1,0 +1,25 @@
+package com.app;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.app.model.Student;
+
+@SpringBootTest
+class UnitDemoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+	@Test
+	public void StudentName() {
+		Student s = new Student();
+		String realname = s.name("Amran");
+		String verifyname = "arman";
+		
+		Assertions.assertEquals(realname, verifyname);
+		
+	}
+
+}

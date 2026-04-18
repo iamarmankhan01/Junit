@@ -1,0 +1,33 @@
+package com.app;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.app.model.Student;
+
+@SpringBootTest
+class UnitDemoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+	
+	@Test
+	public void divsion() {
+		Student student = new Student();
+		int autalvalue = student.div(20, 10);
+		int expetedValue = 2;
+		
+		Assertions.assertEquals(autalvalue,expetedValue);
+	}
+	
+	public void subtraction () {
+		Student s = new Student();
+		int av = s.div(10, 2);
+		int ev = 8;
+		
+		Assertions.assertEquals(av, ev);
+	}
+
+}

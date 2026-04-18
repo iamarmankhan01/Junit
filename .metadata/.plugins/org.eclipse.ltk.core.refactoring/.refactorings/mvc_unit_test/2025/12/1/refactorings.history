@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.mvc_unit_test.UserServiceTest&apos; to &apos;UserControllerWebMvcTest&apos;&#x0D;&#x0A;- Original project: &apos;mvc_unit_test&apos;&#x0D;&#x0A;- Original element: &apos;com.mvc_unit_test.UserServiceTest&apos;&#x0D;&#x0A;- Renamed element: &apos;com.mvc_unit_test.UserControllerWebMvcTest&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;UserServiceTest&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.mvc_unit_test{UserServiceTest.java[UserServiceTest" matchStrategy="1" name="UserControllerWebMvcTest" qualified="false" references="true" similarDeclarations="false" stamp="1767176200896" textual="false" version="1.0"/>
+</session>
